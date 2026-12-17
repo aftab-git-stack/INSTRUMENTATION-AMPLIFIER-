@@ -34,7 +34,8 @@ Vo = RF/R1[1+ 2R’/R][V2-V1]
 <img width="678" height="334" alt="image" src="https://github.com/user-attachments/assets/137f0429-9132-4da7-8832-c19c000f1db8" />
 
 # PRACTICAL GRAPH:
-<img width="353" height="513" alt="image" src="https://github.com/user-attachments/assets/0706c61a-ff67-4668-adcf-bce1183e4191" />
+
+<img width="838" height="1280" alt="image" src="https://github.com/user-attachments/assets/169b2331-3f6d-460a-ad46-ef2899ffa505" />
 
 
 
